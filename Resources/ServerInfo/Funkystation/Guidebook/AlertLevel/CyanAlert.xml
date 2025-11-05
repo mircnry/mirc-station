@@ -1,0 +1,42 @@
+<!--
+SPDX-FileCopyrightText: 2025 taydeo <td12233a@gmail.com>
+SPDX-FileCopyrightText: 2025 mircnry <mircnry@gmail.com>
+
+SPDX-License-Identifier: MIT
+-->
+
+<Document>
+  # Station Alert - Cyan
+
+  <Box>
+    [italic]Called by: Anyone with Command-Level Access at a working Communications Console.[/italic]
+  </Box>
+
+
+  [bold]Conditions:[/bold]
+  Silicon-based lifeforms (henceforth referred to as 'Silicons') such as Borgs and the AI, are under hostile control. All silicons should be avoided and treated as hostile. This does not include IPC or Thaven crewmembers.
+alert-level-cyan-instructions = Report any silicon activity to Security immediately.
+
+  [bold]Security:[/bold]
+
+  Respond to reports of improper silicon activity from crew immediately.
+  
+  [bold]Science:[/bold]
+
+  Respond to reports of improper silicon activity from crew immediately.
+  
+  [bold]Secure Areas:[/bold]
+
+  EVA Storage, Tech Storage, Gravity Generator, Engineering Secure Storage, AI Upload, Vault, Gateway, anywhere else requiring command level access that does not get regularly used.
+
+  It is recommended that all Secure Areas be bolted down unless their use is necessary;
+
+  [bold]General Crew:[/bold]
+
+  All personnel are highly recommended to maximize their Suit Sensors;
+
+  Personnel are to report any suspicious activity to the nearest member of Security, or use their PDA or headsets if required;
+
+  Personnel are highly encouraged to either get into a safe area and avoid contact with Silicons;
+
+</Document>
