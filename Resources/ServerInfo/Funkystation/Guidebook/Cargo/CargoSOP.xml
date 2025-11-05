@@ -2,6 +2,7 @@
 SPDX-FileCopyrightText: 2024 Tadeo <td12233a@gmail.com>
 SPDX-FileCopyrightText: 2025 Tay <td12233a@gmail.com>
 SPDX-FileCopyrightText: 2025 taydeo <td12233a@gmail.com>
+SPDX-FileCopyrightText: 2025 mircnry <mircnry@gmail.com>
 
 SPDX-License-Identifier: MIT
 -->
@@ -13,13 +14,15 @@ SPDX-License-Identifier: MIT
 
   [bold]2.[/bold] In the event of a major crisis, such as Nuclear Operatives or a Blob Organism, expediency is to be favored over paperwork, as excessive bureaucracy may be detrimental to the well-being of the station;
 
-  [bold]3.[/bold] The Quartermaster is not permitted to authorize the ordering of Security equipment and/or gear without express permission from the Head of Security and/or Captain. An exception is made during extreme emergencies, such as Nuclear Operatives or a Blob Organism, where said equipment is to be delivered to Security, post haste;
+  [bold]3.[/bold] The Quartermaster is not permitted to authorize the ordering of Security equipment and/or gear without express permission from the Head of Security and/or Captain. An exception is made during extreme emergencies, such as Nuclear Operatives or a Blob Organism, where said equipment is to be delivered to Security, post-haste;
 
-  [bold]4.[/bold] The Quartermaster is permitted to authorize non-departmental orders (such as a Medical Doctor asking for Insulated Gloves) without express permission from the respective Head of Staff (in this example, the Chief Engineer), utilizing their best judgement, although they may still request a stamped form. However, any breach of Standard Operating Procedure and/or Space Law that results from said order will also implicate the Quartermaster;
+  [bold]4.[/bold] The Quartermaster has the discretion to permit or forbid personal orders from their department Technicians. All rules related to delivery and allowed items still apply to these orders, if allowed;
 
-  [bold]5.[/bold] The Quartermaster is not permitted to authorize the purchase of a Supermatter Crate without express permission from the Chief Engineer;
+  [bold]5.[/bold] The Quartermaster is permitted to authorize non-departmental orders (such as a Medical Doctor asking for Insulated Gloves) without express permission from the respective Head of Staff (in this example, the Chief Engineer), utilizing their best judgement, although they may still request a stamped form. However, any breach of Standard Operating Procedure and/or Space Law that results from said order will also implicate the Quartermaster;
 
-  [bold]6.[/bold] The Quartermaster is required to follow the guidelines put in place for Cargo Technicians;
+  [bold]6.[/bold] The Quartermaster is not permitted to authorize the purchase of a Supermatter Crate without express permission from the Chief Engineer;
+
+  [bold]7.[/bold] The Quartermaster is required to follow the guidelines put in place for Cargo Technicians;
 
   # Cargo Technician
 
@@ -27,7 +30,7 @@ SPDX-License-Identifier: MIT
 
   [bold]2.[/bold] Cargo Technicians are bound to the same rules as the Quartermaster regarding restricted crates (see above);
 
-  [bold]3.[/bold] Cargo Technicians are not permitted to order items for sole personal use with the supply department account without express consent from the Quartermaster. Exception is made if there are more than 2500 spesos available and no outstanding orders. Cargo Technicians may not deplete the entire department account balance for this;
+  [bold]3.[/bold] Cargo Technicians are not permitted to order items for sole personal use with the supply department account without express consent from the Quartermaster. Cargo Technicians may not deplete the entire department account balance for this;
 
   [bold]4.[/bold] Cargo Technicians are not permitted to order non-essential items using the supply account (such as cats, or clothing) without express consent from the Quartermaster;
 
@@ -35,7 +38,7 @@ SPDX-License-Identifier: MIT
 
   [bold]6.[/bold] Cargo Technicians are not permitted to authorize non-departmental orders (such as a Medical Doctor asking for Insulated Gloves) without express permission from the Quartermaster;
 
-  [bold]7.[/bold] Cargo Technicians must ensure at least one copy of every Order Form (ie, the forms produced by the Requests Console) is kept inside Cargo.
+  [bold]7.[/bold] Cargo Technicians must ensure at least one copy of every Order Form (ie, the forms produced by the Requests Console - commonly referred to as 'Blue Slips') is kept inside Cargo.
 
   [bold]8.[/bold] Cargo Technicians must send back all crates that have been ordered, with accompanying stamped manifest inside the crate;
 
